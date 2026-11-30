@@ -24,6 +24,8 @@ An Agentic Retrieval-Augmented Generation system that answers complex questions 
 | Development (`eval_questions.csv`) | 43 | 84% | 100% | 100% |
 | Held-out (`holdout_questions.csv`) | 18 | 56% | 89% | 94% |
 
+![Retrieval results](images/2_retrieval_results.png)
+
 Measured with the offline fallback embedder (TF-IDF + SVD), about 5 ms per query. The default `bge-small-en-v1.5` has not been benchmarked on these sets yet.
 
 - Splitting multi-course questions per course is what lets "Compare X in PY101 and ML301" bring back evidence from both courses instead of the course whose wording happens to match best.
@@ -91,6 +93,7 @@ analyze_data(..., "__import__('os').listdir('.')") ->  Rejected: expression uses
 | `scripts/eval_retrieval.py` | retrieval hit@k per question category |
 | `scripts/eval_agent.py` | end-to-end answer accuracy and refusals |
 | `scripts/draw_pipeline.py` | draws `images/1_pipeline.png` |
+| `scripts/plot_retrieval.py` | runs the retrieval evaluation on both sets and draws `images/2_retrieval_results.png` |
 | `tests/test_agent_offline.py` | every branch of the agent loop with a scripted model |
 | `make_course_materials.py` | generates the course PDF/DOCX/CSV/TXT files |
 | `data/courses/` | 3 courses (PY101, DA201, ML301) x syllabus PDF, lecture notes DOCX, schedule CSV, FAQ TXT |
