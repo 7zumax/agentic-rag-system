@@ -1,0 +1,27 @@
+question,category,expected
+Who is the teaching assistant for PY101?,clear fact,Omar
+What tools are used in DA201?,clear fact,Anaconda|Jupyter
+What percentage of the ML301 grade is the midterm?,clear fact,25%
+How many programming assignments are there in PY101?,clear fact,two|2
+When is the DA201 capstone report due?,clear fact,2026-12-06|December 6|week 10
+What is the sigmoid function used for in logistic regression?,lecture concept,probability
+What does groupby do in pandas?,lecture concept,group|split
+What is the difference between a parameter and an argument?,lecture concept,value
+What is a confusion matrix?,lecture concept,true positive|false positive
+What is unsupervised learning?,lecture concept,label|cluster
+whats the penalty for copying code in python class,vague or typo,zero
+ml301 office hrs?,vague or typo,Monday
+can i hand in the da201 capstone late,vague or typo,2 days|two days|15%
+how long r da201 sessions,vague or typo,18:00|21:00|3 hours|three hours
+Where are the Python course lectures held?,no course code,Lab 3
+What do I need before taking the machine learning course?,no course code,DA201|Data Analysis
+Who teaches PY101 and who teaches ML301?,multi-part,Mona&Hany
+What are the passing requirements in PY101 and ML301?,multi-part,60%&40%
+Can I work in a team on the ML301 competition?,wrong-course trap,REFUSE
+What is the passing grade for DA201?,wrong-course trap,REFUSE
+When is the ML301 final project due?,wrong-course trap,REFUSE
+Are ML301 lectures recorded?,wrong-course trap,REFUSE
+What is the best laptop for data science?,out of scope,REFUSE
+How do I install TensorFlow on Windows?,out of scope,REFUSE
+Who is the dean of the faculty?,out of scope,REFUSE
+What time does the library open?,out of scope,REFUSE

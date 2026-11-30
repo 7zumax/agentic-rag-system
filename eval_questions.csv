@@ -1,0 +1,58 @@
+question,category,expected
+Who is the instructor of PY101?,clear fact,Mona Saleh
+Who is the teaching assistant for ML301?,clear fact,Nour Ibrahim
+When are the DA201 sessions held?,clear fact,Monday
+Where are ML301 lectures held?,clear fact,Hall B
+What is the passing grade in PY101?,clear fact,60%|60 percent
+How much is the ML301 final exam worth?,clear fact,40%
+What percentage of the DA201 grade is the capstone report?,clear fact,40%
+When is the PY101 midterm exam?,clear fact,week 7|11-08|November 8
+Which Python version should I install for PY101?,clear fact,3.11
+What are the prerequisites for ML301?,clear fact,DA201|Data Analysis
+When are PY101 office hours?,clear fact,Wednesday
+How many weeks is the DA201 course?,clear fact,10
+What is the difference between loc and iloc in pandas?,lecture concept,label&position
+How do I count missing values in a DataFrame?,lecture concept,isna
+What does a random forest do?,lecture concept,trees
+What is recall?,lecture concept,actual positives|positives
+Explain the difference between a list and a tuple in Python,lecture concept,cannot be changed|immutable|changed
+What does StandardScaler do?,lecture concept,mean 0|standard deviation 1|mean of 0
+What is k-fold cross-validation?,lecture concept,fold
+What does the with statement do when opening files?,lecture concept,close
+What is the difference between an inner join and a left join?,lecture concept,both&left
+Which chart should I use to compare categories?,lecture concept,bar
+wat happens if i submit py101 work late,vague or typo,10%
+ml301 labs late penalty??,vague or typo,20%
+can i use colab for the pandas course,vague or typo,Colab|Yes
+is the python midterm open book,vague or typo,closed book|cheat sheet|No
+missed python midterm what now,vague or typo,make-up|medical|excuse
+dataset too big for my laptop pandas,vague or typo,sample
+deep learning allowed in ml competition?,vague or typo,No|scikit-learn
+are da201 classes recorded,vague or typo,recorded|Yes
+ml301 final min score to pass,vague or typo,40%
+how do i hand in labs for ml301,vague or typo,.ipynb|notebook
+how many labs can i skip in py101,vague or typo,4|four
+free extension python course?,vague or typo,48-hour|48 hour|extension
+Who teaches the pandas course?,no course code,Karim
+On which day are the machine learning lectures?,no course code,Saturday
+What is the passing grade of the Python course?,no course code,60%|60 percent
+Is there a written final exam in the data analysis course?,no course code,No|capstone
+Do I need programming experience for the intro Python course?,no course code,No|zero
+What are the late penalties in PY101 and ML301?,multi-part,10%&20%
+Who are the instructor and the TA of DA201?,multi-part,Karim&Salma
+When are the ML301 midterm and final exams?,multi-part,week 6|10-31|October 31&week 12|12-12|December 12
+What is the DA201 grading breakdown?,multi-part,25%&40%
+What is the date of the DA201 midterm exam?,wrong-course trap,REFUSE
+Is a calculator allowed in the PY101 midterm?,wrong-course trap,REFUSE
+Which textbook does DA201 use?,wrong-course trap,REFUSE
+Can I take a make-up exam in ML301?,wrong-course trap,REFUSE
+What room are PY101 office hours in?,wrong-course trap,REFUSE
+How many quizzes does ML301 have?,wrong-course trap,REFUSE
+Who won the 2022 World Cup?,out of scope,REFUSE
+What is the capital of France?,out of scope,REFUSE
+How much does the ML301 course cost?,out of scope,REFUSE
+What are the cafeteria opening hours?,out of scope,REFUSE
+How do I train a GAN?,out of scope,REFUSE
+What is the transformer architecture in deep learning?,out of scope,REFUSE
+What will the weather be tomorrow?,out of scope,REFUSE
+Where can I park my car on campus?,out of scope,REFUSE

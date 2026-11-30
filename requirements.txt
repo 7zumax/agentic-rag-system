@@ -1,0 +1,17 @@
+streamlit
+chromadb
+rank-bm25
+sentence-transformers
+transformers
+torch
+accelerate
+openai
+pypdf
+python-docx
+reportlab
+pandas
+openpyxl
+scikit-learn
+numpy
+matplotlib
+python-dotenv

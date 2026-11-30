@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+index/
+*_agent_results.csv
+.ipynb_checkpoints/
